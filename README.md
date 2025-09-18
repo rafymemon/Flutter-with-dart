@@ -1,2 +1,16 @@
-# Flutter-with-dart
-This repository contains my Flutter Basics with Dart projects. The goal of this repository is to:  Understand Flutter UI development fundamentals. ⚡ Note: I may not actively use Flutter in my future work. However, this repository serves as a record of my academic practice in Mobile Application Development (MAD).
+# flutter_application_1
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
